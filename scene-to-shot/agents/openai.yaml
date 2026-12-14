@@ -1,0 +1,4 @@
+interface:
+  display_name: "影视创作顾问 · Scene to Shot"
+  short_description: "从剧本诊断、对白和表演，到镜头调度、剪辑声音、制片核算与资料查证"
+  default_prompt: "请用 $scene-to-shot 把我给的一场戏改成可拍版本，并标出最应该保留的动作和镜头。"

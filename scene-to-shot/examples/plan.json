@@ -1,0 +1,28 @@
+{
+  "fps": 24, "target_frames": 720, "currency": "CNY", "cap": "3500.00", "reserve_pct": "10",
+  "shots": [
+    {"id":"12a","setup":"A","frames":120},
+    {"id":"12b","setup":"B","frames":96},
+    {"id":"12c","setup":"A","frames":168},
+    {"id":"12d","setup":"B","frames":192},
+    {"id":"12e","setup":"C","frames":144}
+  ],
+  "costs": [
+    {"item":"场地半天","qty":1,"rate":"600"},
+    {"item":"演员半天","qty":2,"rate":"400"},
+    {"item":"摄制人员半天","qty":2,"rate":"400"},
+    {"item":"器材包","qty":1,"rate":"300"},
+    {"item":"道具套","qty":2,"rate":"50"},
+    {"item":"后期","qty":1,"rate":"400"}
+  ],
+  "schedule": [
+    {"id":"prep","start":780,"end":810,"resources":["棚","摄影","录音"]},
+    {"id":"A","start":810,"end":855,"resources":["棚","父","女","摄影","录音"]},
+    {"id":"break","start":855,"end":870,"resources":["全组休息","棚","父","女","摄影","录音"]},
+    {"id":"reset","start":870,"end":885,"resources":["棚","摄影"]},
+    {"id":"B","start":885,"end":920,"resources":["棚","父","女","摄影","录音"]},
+    {"id":"move","start":920,"end":935,"resources":["棚","摄影"]},
+    {"id":"C","start":935,"end":965,"resources":["棚","父","摄影","录音"]},
+    {"id":"wrap","start":965,"end":990,"resources":["棚","摄影","录音"]}
+  ]
+}
