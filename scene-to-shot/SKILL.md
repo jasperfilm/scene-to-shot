@@ -1,11 +1,15 @@
 ---
 name: scene-to-shot
-description: 中文影视戏剧创作顾问。用于从梗概到剧本、角色对白与喜剧修改、短剧或剧集设计、分镜与现场调度、表演排练、摄影照明、剪辑声音、制片预算排期、纪录片、影评影史及授权资料检索。Use for screenwriting, directing and practical film production, including bilingual briefs. 可在没有外部书库时直接创作。
+description: 影视戏剧创作顾问。用于从梗概到剧本、角色对白与喜剧修改、短剧或剧集设计、分镜与现场调度、表演排练、摄影照明、剪辑声音、制片预算排期、纪录片、影评影史及授权资料检索。Use for screenwriting, directing, blocking, rehearsal, shot lists, editing, sound, scheduling and budgeting, including multilingual projects. 可在没有外部书库时直接创作。
 ---
 
 # 影视创作顾问 · Scene to Shot
 
-先交付用户要用的那件东西。写戏就给可排练的戏，定机位就给可落地的图和镜头表，问出处就给证据与缺口。只读与任务直接相关的指南和模板，模板中的字段可按项目裁剪。用用户的语言，保留其人物、语气和创作决定。
+先交付用户要用的那件东西。写戏就给可排练的戏，定机位就给可落地的图和镜头表，问出处就给证据与缺口。只读与任务直接相关的指南和模板，模板中的字段可按项目裁剪。保留作者的人物、语气和创作决定。
+
+Follow the requested language for each deliverable. Keep dialogue in its original language unless the user asks for a rewrite in another language or a translation. If no language is specified, use the user's language for notes. Preserve names, shot IDs and production cues across versions.
+
+对白、字幕和工作笔记可以各用一种语言。只要求翻译笔记时，保留角色说话的原文、方言和语码切换。用户指定逐字保留的句子原样交付。译配后重新核对实际口播、动作触发点和字幕可读性，原语种时长只作参考。
 
 ## 从哪个问题开始
 

@@ -2,7 +2,7 @@
 
 [简体中文](README.md) / English · [Install](docs/install.md) · [Before and after](docs/before-after.md) · [Release notes](CHANGELOG.md)
 
-**Take a scene from dialogue to rehearsal, then check the cut frame by frame.** A Chinese-first Codex skill for writers, directors and small crews. Give it a draft or a production constraint. No reference library is required.
+**Take a scene from script to rehearsal and check whether the shoot will work.** Scene to Shot is an open-source toolkit for screenwriting, directing, blocking and rehearsal. Use the [Agent Skill](scene-to-shot/SKILL.md) with a compatible AI assistant, or run the standalone Python tools to check shot timing, schedules and budgets.
 
 > **The Repair Slip**<br>
 > Tomorrow is Dad’s first day of retirement. He tells his daughter the shop opens at nine. She should be there at ten to. She signs her own name on the repair slip. He sets the front door key beside her hand and switches off his alarm.<br>
@@ -24,13 +24,13 @@ CAUGHT remove 12e / 576 frames / -144 frames
 DEMO   temporary project only
 ~~~
 
-The demo stages a temporary Codex project, checks the budget and duration, then drops the last shot from a copy. It cleans up on exit. For a persistent project install, follow the [bilingual walkthrough](docs/install.md). Release candidate **1.0.0-rc.2**.
+The demo creates a temporary project, checks the budget and duration, then drops the last shot from a copy. It cleans up on exit. For a persistent project install, follow the [bilingual walkthrough](docs/install.md). Release candidate **1.0.0-rc.2**.
 
-Ask Codex in the installed project or explicitly point a compatible assistant at [SKILL.md](scene-to-shot/SKILL.md).
+Select scene-to-shot in a compatible assistant, or ask an assistant with file access to read [SKILL.md](scene-to-shot/SKILL.md) and the relevant guides. Try this prompt.
 
-> Use $scene-to-shot. In a 30-second scene a father hands over his repair shop to his daughter. He wants to retire but hates leaving. Give me playable actions, a single camera position and one final question. What could get lost in the frame? Answer in English.
+> In a 30-second scene a father hands over his repair shop to his daughter. He wants to retire but hates leaving. Give me playable actions, a single camera position and one final question. What could get lost in the frame? Answer in English.
 
-The guides, worksheets and most command messages are in Chinese. Ask for output in your language. The host model handles creative decisions. The scripts use only the Python standard library and work offline.
+The guides, worksheets and most command messages are in Chinese. You can specify separate languages for dialogue and production notes. For example, keep the original Japanese lines and write rehearsal notes in English. Language quality depends on the model. The scripts use only the Python standard library and work offline.
 
 ## Choose a starting point
 
